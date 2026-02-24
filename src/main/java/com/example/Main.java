@@ -1,4 +1,4 @@
-package com.shop;
+package com.example;
 
 public class Main {
     public Main() {
